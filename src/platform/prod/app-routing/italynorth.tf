@@ -138,7 +138,7 @@ module "application_gateway_itn" {
 }
 
 resource "azurerm_monitor_diagnostic_setting" "application_gateway_itn" {
-  name                           = "${module.application_gateway_itn.name}-waf-metrics"
+  name                           = "${module.application_gateway_itn.name}-frontier-metrics"
   target_resource_id             = module.application_gateway_itn.id
   log_analytics_workspace_id     = local.platform_observability.monitoring_italynorth.log.id
   log_analytics_destination_type = "Dedicated"
