@@ -136,3 +136,18 @@ module "application_gateway_itn" {
 
   tags = local.tags
 }
+
+resource "azurerm_monitor_diagnostic_setting" "application_gateway_itn" {
+  name                           = "${module.application_gateway_itn.name}-frontier-metrics"
+  target_resource_id             = module.application_gateway_itn.id
+  log_analytics_workspace_id     = local.platform_observability.monitoring_italynorth.log.id
+  log_analytics_destination_type = "Dedicated"
+
+  enabled_log {
+    category = "ApplicationGatewayFirewallLog"
+  }
+
+  enabled_metric {
+    category = "AllMetrics"
+  }
+}
