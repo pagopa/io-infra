@@ -90,8 +90,8 @@ locals {
       partition_key_version = null
 
       autoscale_settings = {
-        # Unused, 17000 is the minimum value for the current collection configuration
-        max_throughput = 17000
+        # Unused, 18000 is the minimum value for the current collection configuration
+        max_throughput = 18000
       }
     },
     {
