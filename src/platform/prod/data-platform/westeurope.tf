@@ -36,7 +36,7 @@ module "event_hubs_weu" {
       action  = "Allow"
     },
     {
-      ip_mask = "93.189.21.104", # PDND
+      ip_mask = "63.189.21.104", # PDND
       action  = "Allow"
     },
     {
