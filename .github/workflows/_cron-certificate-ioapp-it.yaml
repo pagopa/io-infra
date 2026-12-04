@@ -17,7 +17,7 @@ permissions:
 jobs:
   prod:
     name: "ioapp.it"
-    uses: pagopa/dx/.github/workflows/release-certificate-v1.yaml@main
+    uses: pagopa/dx/.github/workflows/release-certificate-v1.yaml@ff4dd8cb711c5094db5fa09e247f62f25ffdf830 # main
     secrets: inherit
     with:
       force_renewal: ${{ inputs.force_renewal || false }}

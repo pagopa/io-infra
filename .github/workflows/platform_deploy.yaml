@@ -16,7 +16,7 @@ on:
       - ".github/workflows/platform_deploy.yaml"
 jobs:
   platform_cdn_prod_deploy:
-    uses: pagopa/dx/.github/workflows/infra_apply.yaml@main
+    uses: pagopa/dx/.github/workflows/infra_apply.yaml@ff4dd8cb711c5094db5fa09e247f62f25ffdf830 # main
     name: Prod - Code Deploy
     secrets: inherit
     with:
