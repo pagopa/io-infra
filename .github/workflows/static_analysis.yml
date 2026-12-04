@@ -15,7 +15,7 @@ on:
 
 jobs:
   static_analysis:
-    uses:  pagopa/dx/.github/workflows/static_analysis.yaml@main
+    uses:  pagopa/dx/.github/workflows/static_analysis.yaml@ff4dd8cb711c5094db5fa09e247f62f25ffdf830 # main
     name: Terraform Validation
     secrets: inherit
     with:

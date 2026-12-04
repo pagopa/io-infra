@@ -20,7 +20,7 @@ on:
 
 jobs:
   platform_cdn_prod_code_review:
-    uses: pagopa/dx/.github/workflows/infra_plan.yaml@main
+    uses: pagopa/dx/.github/workflows/infra_plan.yaml@ff4dd8cb711c5094db5fa09e247f62f25ffdf830 # main
     name: Prod - Code Review
     secrets: inherit
     with:
