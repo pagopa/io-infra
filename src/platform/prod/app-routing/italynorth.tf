@@ -144,7 +144,7 @@ resource "azurerm_monitor_diagnostic_setting" "application_gateway_itn" {
   log_analytics_destination_type = "Dedicated"
 
   enabled_log {
-    category = "ApplicationGatewayFirewallLog"
+    category = "ApplicationGatewayPerformanceLog"
   }
 
   enabled_metric {
