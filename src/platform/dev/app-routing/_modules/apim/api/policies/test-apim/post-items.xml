@@ -2,7 +2,7 @@
   <inbound>
     <base />
     <choose>
-      <when condition='@(((Jwt)context.Variables["validated-jwt"]).Claims.ContainsKey("roles") &amp;&amp; ((Jwt)context.Variables["validated-jwt"]).Claims["roles"].Contains("ApiWrite"))'>
+      <when condition="@(((Jwt)context.Variables["validated-jwt"]).Claims.ContainsKey("roles") && ((Jwt)context.Variables["validated-jwt"]).Claims["roles"].Contains("ApiWrite"))">
         <return-response>
           <set-status code="200" reason="OK" />
           <set-header name="Content-Type" exists-action="override">
