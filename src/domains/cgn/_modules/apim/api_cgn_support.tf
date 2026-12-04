@@ -24,7 +24,7 @@ module "apim_v2_product_cgn_support_func" {
 }
 
 data "http" "cgn_support_func_openapi" {
-  url = "https://raw.githubusercontent.com/pagopa/io-cgn/refs/heads/main/apps/support-func/openapi/index.yaml"
+  url = "https://raw.githubusercontent.com/pagopa/io-cgn/8b9be2f7271e1570fbaad4a70e11fd6e33b4fec3/apps/support-func/openapi/index.yaml"
 }
 
 module "api_v2_cgn_support_func" {
