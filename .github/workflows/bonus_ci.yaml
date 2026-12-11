@@ -16,7 +16,7 @@ on:
 
 jobs:
   code_review_prod:
-    uses: pagopa/dx/.github/workflows/infra_plan.yaml@main
+    uses: pagopa/dx/.github/workflows/infra_plan.yaml@5b00150144ebe5cfed4c8ca396fbac51ce08a80b # main
     name: Terraform Plan
     secrets: inherit
     with:

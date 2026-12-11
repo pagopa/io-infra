@@ -10,7 +10,7 @@ on:
 
 jobs:
   release_prod:
-    uses: pagopa/dx/.github/workflows/infra_apply.yaml@main
+    uses: pagopa/dx/.github/workflows/infra_apply.yaml@5b00150144ebe5cfed4c8ca396fbac51ce08a80b # main
     name: Terraform Apply
     secrets: inherit
     with:
