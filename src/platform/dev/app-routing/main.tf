@@ -16,7 +16,13 @@ terraform {
   }
 }
 
+locals {
+  dev_io_subscription_id = "a4e96bcd-59dc-4d66-b2f7-5547ad157c12"
+}
+
 provider "azurerm" {
+  subscription_id = local.dev_io_subscription_id
+
   features {
   }
 }

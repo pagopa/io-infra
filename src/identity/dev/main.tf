@@ -39,6 +39,7 @@ module "federated_identities" {
         "PagoPA IaC Reader",
         "Reader and Data Access",
         "Storage Blob Data Reader",
+        "Container Apps Operator",
       ]
       resource_groups = {
         terraform-state-rg = [
@@ -60,7 +61,8 @@ module "federated_identities" {
         "Storage Blob Data Contributor",
         "Key Vault Contributor",
         "Role Based Access Control Administrator",
-        "User Access Administrator"
+        "User Access Administrator",
+        "Container Apps Contributor",
       ]
       resource_groups = {
         io-d-itn-platform-rg-01 = [

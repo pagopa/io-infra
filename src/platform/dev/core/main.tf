@@ -8,6 +8,10 @@ terraform {
   }
 
   required_providers {
+    azapi = {
+      source  = "azure/azapi"
+      version = "~> 2.9"
+    }
     azuread = {
       source  = "hashicorp/azuread"
       version = "~> 3.0"
@@ -23,7 +27,17 @@ terraform {
   }
 }
 
+locals {
+  dev_io_subscription_id = "a4e96bcd-59dc-4d66-b2f7-5547ad157c12"
+}
+
+provider "azapi" {
+  subscription_id = local.dev_io_subscription_id
+}
+
 provider "azurerm" {
+  subscription_id = local.dev_io_subscription_id
+
   features {
   }
 }
