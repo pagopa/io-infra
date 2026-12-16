@@ -158,10 +158,11 @@ locals {
     IDP_FRIENDLY_NAMES_PROD_URL = "https://assets.io.oneid.pagopa.it/assets/idpFriendlyNameList.json"
 
 
-    ONEID_UAT_CLIENT_ID        = "XbFEUWXdvQGOU1usvMURZv4YWQjYFS0ggAk0xyFCEKc"
-    ONEID_UAT_CLIENT_SECRET    = "@Microsoft.KeyVault(VaultName=${data.azurerm_key_vault.auth.name};SecretName=sm-oneid-uat-client-secret)"
-    ONEID_UAT_ISSUER           = "https://uat.io.oneid.pagopa.it"
-    IDP_FRIENDLY_NAMES_UAT_URL = "https://assets.uat.io.oneid.pagopa.it/assets/idpFriendlyNameList.json"
+    ONEID_UAT_CLIENT_ID            = "XbFEUWXdvQGOU1usvMURZv4YWQjYFS0ggAk0xyFCEKc"
+    ONEID_UAT_CLIENT_SECRET        = "@Microsoft.KeyVault(VaultName=${data.azurerm_key_vault.auth.name};SecretName=sm-oneid-uat-client-secret)"
+    ONEID_UAT_ISSUER               = "https://uat.io.oneid.pagopa.it"
+    ONEID_UAT_ALLOWED_FISCAL_CODES = "@Microsoft.KeyVault(VaultName=${data.azurerm_key_vault.auth.name};SecretName=allowed-uat-oi-fiscal-codes)"
+    IDP_FRIENDLY_NAMES_UAT_URL     = "https://assets.uat.io.oneid.pagopa.it/assets/idpFriendlyNameList.json"
 
 
   }
