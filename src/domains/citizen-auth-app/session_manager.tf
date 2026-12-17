@@ -164,7 +164,10 @@ locals {
     ONEID_UAT_ALLOWED_FISCAL_CODES = "@Microsoft.KeyVault(VaultName=${data.azurerm_key_vault.auth.name};SecretName=allowed-uat-oi-fiscal-codes)"
     IDP_FRIENDLY_NAMES_UAT_URL     = "https://assets.uat.io.oneid.pagopa.it/assets/idpFriendlyNameList.json"
 
-
+    FF_SM_PT4_ROLLBACK                          = "BETA"
+    IO_SESSION_MANAGER_INTERNAL_OI_API_BASE_URL = "https://io-p-itn-auth-sm-int-ca-01.orangepond-67897535.italynorth.azurecontainerapps.io/api/auth/v2"
+    IO_SESSION_MANAGER_INTERNAL_OI_API_KEY      = "@Microsoft.KeyVault(VaultName=${data.azurerm_key_vault.auth.name};SecretName=${azurerm_key_vault_secret.sm_int_oi_api_key_for_sm_legacy.name})"
+    SM_PT4_ALLOWED_FISCAL_CODES                 = "@Microsoft.KeyVault(VaultName=${data.azurerm_key_vault.auth.name};SecretName=sm-internal-ff-allowed-fiscal-codes)"
   }
 }
 
