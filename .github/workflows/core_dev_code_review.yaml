@@ -21,7 +21,7 @@ on:
 
 jobs:
   dev_itn_core_code_review:
-    uses: pagopa/dx/.github/workflows/infra_plan.yaml@main
+    uses: pagopa/dx/.github/workflows/infra_plan.yaml@d2ad542b1eaa148b085191b7c7475eb90596967c # main
     name: Dev - Code Review
     secrets: inherit
     with:

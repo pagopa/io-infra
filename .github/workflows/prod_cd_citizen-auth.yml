@@ -12,7 +12,7 @@ on:
 
 jobs:
   deploy_common:
-    uses: pagopa/dx/.github/workflows/release-terraform-legacy-v1.yaml@main
+    uses: pagopa/dx/.github/workflows/release-terraform-legacy-v1.yaml@d2ad542b1eaa148b085191b7c7475eb90596967c # main
     name: Deploy Common
     secrets: inherit
     with:
@@ -23,7 +23,7 @@ jobs:
 
   deploy_app:
     needs: [deploy_common]
-    uses: pagopa/dx/.github/workflows/release-terraform-legacy-v1.yaml@main
+    uses: pagopa/dx/.github/workflows/release-terraform-legacy-v1.yaml@d2ad542b1eaa148b085191b7c7475eb90596967c # main
     name: Deploy App
     secrets: inherit
     with:
