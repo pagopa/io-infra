@@ -11,7 +11,7 @@ on:
 
 jobs:
   deploy:
-    uses: pagopa/dx/.github/workflows/release-terraform-legacy-v1.yaml@main
+    uses: pagopa/dx/.github/workflows/release-terraform-legacy-v1.yaml@a8001aacf80d35eeb421370dd24e88a6521cf239 # main
     name: Deploy
     secrets: inherit
     with:
